@@ -11,7 +11,7 @@ int main()
     {
         digit = n % 10;
 
-        if(digit == 4 && digit == 7)
+        if(digit == 4 || digit == 7)
         {
             count++;
         }
@@ -19,7 +19,7 @@ int main()
         n = n / 10;
     }
 
-    if(count == 4 && count == 7)
+    if(count == 4 || count == 7)
 
         printf("YES\n");
 
